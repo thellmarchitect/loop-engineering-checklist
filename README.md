@@ -93,7 +93,7 @@ A bad prompt fails once. A bad loop fails on repeat — and bills you for every 
 
 ## Credit where due
 
-The term "loop engineering" was coined by [Addy Osmani](https://addyosmani.com/blog/loop-engineering/). The four-move cycle framing comes from [Anthropic's engineering blog](https://www.anthropic.com/engineering/building-agents-with-the-claude-agent-sdk). The gloriously dumb original: Geoffrey Huntley's Ralph loop.
+The framing was popularized by [Addy Osmani's *Loop Engineering*](https://addyosmani.com/blog/loop-engineering/), which credits Peter Steinberger and Anthropic's Boris Cherny. The loop itself — gather context → take action → verify work → repeat — comes from [Building agents with the Claude Agent SDK](https://claude.com/blog/building-agents-with-the-claude-agent-sdk). The gloriously dumb original: Geoffrey Huntley's [Ralph loop](https://ghuntley.com/ralph/) (July 2025).
 
 ---
 
