@@ -11,9 +11,9 @@ This is the exact setup from my video on loop engineering: the stop-condition te
 
 ## The one rule before you start
 
-A loop is just four moves, repeating: **gather context → take action → verify the work → repeat.**
+A loop is just three moves, on repeat: **gather context → take action → verify the work.**
 
-"Take action" comes free — that's the agent itself (Claude Code already edits files, runs commands, executes tests). The other three are on you. This checklist builds them in the right order:
+"Take action" comes free — that's the agent itself (Claude Code already edits files, runs commands, executes tests). The other two are on you. This checklist builds them in the right order:
 
 **Verification first. Generation second.** If you define what "done" looks like before the loop ever runs, you get autonomy. If you don't, you get a money furnace.
 
