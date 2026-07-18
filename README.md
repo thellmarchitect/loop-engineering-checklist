@@ -4,7 +4,7 @@
 
 This is the exact setup from my video on loop engineering: the stop-condition template, the verification setup, and the state file I use to run Claude Code loops unsupervised.
 
-📺 Watch the video: [(https://youtu.be/9LTG28SFNF0)]
+📺 Watch the video: https://youtu.be/9LTG28SFNF0
 🎥 More like this: [@TheLLMArchitect](https://www.youtube.com/@TheLLMArchitect)
 
 ---
