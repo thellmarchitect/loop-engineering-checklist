@@ -23,7 +23,7 @@ A loop is just four moves, repeating: **gather context → take action → verif
 
 ### 1. Write the goal down — outside the loop
 
-- [ ] The task lives in a spec file (`SPEC.md`), not in your prompt
+- [ ] The task lives in a spec file — fill out `templates/SPEC.md`, not your prompt
 - [ ] The spec describes **outcomes**, not steps ("users can reset passwords via email" — not "edit auth.py")
 - [ ] A fresh agent with zero context could read the spec and know what to build
 - [ ] The prompt itself stays tiny: *"Read SPEC.md and LOOP_STATE.md. Pick one unfinished task. Do it. Update LOOP_STATE.md."*
@@ -88,6 +88,7 @@ A bad prompt fails once. A bad loop fails on repeat — and bills you for every 
 | File | What it is |
 |---|---|
 | `README.md` | This checklist |
+| `templates/SPEC.md` | The goal, written outside the loop — outcomes, not steps |
 | `templates/LOOP_STATE.md` | The state file — the loop's memory on disk |
 | `templates/STOP_CONDITIONS.md` | Fill-in-the-blank stop condition template |
 
